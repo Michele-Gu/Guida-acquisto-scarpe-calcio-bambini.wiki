@@ -7,6 +7,7 @@ Prima di tutto, è importante ricordare che non tutte le scarpe da calcio sono c
 ## Guida all'acquisto di scarpe da calcio per bambini: Cosa cercare
 ### Materiale
 Il materiale delle [scarpe da calcio](https://www.opinioniprodotto.it/migliori-scarpe-da-calcio-per-bambini/) può fare una grande differenza in termini di comfort e durata. Le scarpe in pelle naturale tendono ad essere più comode e si adattano meglio al piede, mentre quelle in sintetico possono durare più a lungo.
+
 ![come scegliere le migliori scarpe da calcio per bambini](https://unsplash.com/it/foto/AzDHa9F9uBY)
 
 ### Misura
@@ -53,7 +54,7 @@ Considera l'opzione di acquistare scarpe usate. Molti bambini superano rapidamen
 
 ## Scarpe da calcio per Bambini quali scegliere: Domande frequenti FAQ
 
-###1. Quanto spesso dovrei sostituire le scarpe da calcio del mio bambino?
+### 1. Quanto spesso dovrei sostituire le scarpe da calcio del mio bambino?
 Dipende da quanto velocemente crescono i piedi del tuo bambino e da quanto intensamente usano le scarpe. In generale, dovresti controllare la misura delle scarpe ogni 3-4 mesi.
 
 ### 2. Posso lavare le scarpe da calcio in lavatrice?
