@@ -7,6 +7,7 @@ Prima di tutto, è importante ricordare che non tutte le scarpe da calcio sono c
 ## Guida all'acquisto di scarpe da calcio per bambini: Cosa cercare
 ### Materiale
 Il materiale delle [scarpe da calcio](https://www.opinioniprodotto.it/migliori-scarpe-da-calcio-per-bambini/) può fare una grande differenza in termini di comfort e durata. Le scarpe in pelle naturale tendono ad essere più comode e si adattano meglio al piede, mentre quelle in sintetico possono durare più a lungo.
+![come scegliere le migliori scarpe da calcio per bambini](https://unsplash.com/it/foto/AzDHa9F9uBY)
 
 ### Misura
 Assicurarsi che le scarpe abbiano la misura giusta è fondamentale. Se sono troppo strette, potrebbero causare dolore e vesciche. Se sono troppo larghe, il bambino potrebbe scivolare e cadere. La regola d'oro è che dovrebbero esserci circa 1/2 pollice tra l'estremità del dito più lungo e la fine della scarpa.
