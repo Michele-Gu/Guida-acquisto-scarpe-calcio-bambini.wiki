@@ -50,8 +50,9 @@ Non sempre il prezzo più alto significa la migliore qualità. Ci sono molte sca
 ### Usato o Nuovo?
 Considera l'opzione di acquistare scarpe usate. Molti bambini superano rapidamente le loro scarpe da calcio, e molte volte queste scarpe usate sono ancora in buone condizioni.
 
-## FAQ
-1. Quanto spesso dovrei sostituire le scarpe da calcio del mio bambino?
+## Scarpe da calcio per Bambini quali scegliere: Domande frequenti FAQ
+
+###1. Quanto spesso dovrei sostituire le scarpe da calcio del mio bambino?
 Dipende da quanto velocemente crescono i piedi del tuo bambino e da quanto intensamente usano le scarpe. In generale, dovresti controllare la misura delle scarpe ogni 3-4 mesi.
 
 ### 2. Posso lavare le scarpe da calcio in lavatrice?
